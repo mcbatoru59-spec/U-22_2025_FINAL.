@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>U-22 MCBATTLE 2025 FINAL — 32人トーナメント (1回戦のみ)</title>
+<style>
+  :root{
+    --bg:#000000;
+    --panel:#111111;
+    --muted:#333333;
+    --accent:#ffffff;
+    --white:#ffffff;
+    --glow: 0 6px 18px rgba(255,255,255,0.1);
+    --radius:8px;
+    --font-sans: "Noto Sans JP", "Helvetica Neue", Arial, sans-serif;
+  }
+
+  html,body{
+    height:100%;
+    margin:0;
+    background:var(--bg);
+    color:var(--white);
+    font-family:var(--font-sans);
+    -webkit-font-smoothing:antialiased;
+  }
+
+  header{
+    padding:22px 14px 6px;
+    text-align:center;
+  }
+
+  h1{
+    margin:0;
+    font-size:28px;
+    letter-spacing:2px;
+    color:var(--accent);
+    text-shadow: 0 2px 0 rgba(0,0,0,0.6);
+  }
+
+  .sub{
+    margin-top:6px;
+    color:#cccccc;
+    font-size:13px;
+  }
+
+  /* Board: 縦一列 */
+  .wrap {
+    padding:18px;
+  }
+
+  .board {
+    display:flex;
+    flex-direction: column;
+    gap:28px;
+    align-items: center;
+    padding:14px;
+  }
+
+  .column {
+    display:flex;
+    flex-direction: column;
+    gap:18px;
+    width: 90%;
+    max-width: 600px;
+  }
+
+  .round-title {
+    font-size:16px;
+    font-weight:800;
+    color:#ffffff;
+    text-align:center;
+    padding:8px 12px;
+    background: rgba(255,255,255,0.1);
+    border-radius:6px;
+    border-bottom:2px solid rgba(255,255,255,0.2);
+  }
+
+  .match {
+    background: rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius: var(--radius);
+    padding:10px;
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    gap:6px;
+    box-shadow: var(--glow);
+  }
+
+  .player {
+    display:block;
+    text-decoration:none;
+    color:#ffffff;
+    padding:8px 10px;
+    border-radius:6px;
+    font-weight:700;
+    font-size:14px;
+    letter-spacing:0.6px;
+    background: rgba(255,255,255,0.05);
+    transition: transform .12s ease, background .12s ease;
+    text-align:center;
+    border:2px solid transparent;
+  }
+
+  .player:hover {
+    transform:translateY(-3px);
+    background: rgba(255,255,255,0.15);
+    border-color: rgba(255,255,255,0.25);
+  }
+
+  .player::after{
+    content: " 🔗";
+    font-size:12px;
+    opacity:0;
+    margin-left:6px;
+    transition: opacity .12s;
+  }
+  .player:hover::after{ opacity:1; }
+
+  .vs {
+    text-align:center;
+    font-size:12px;
+    color:#cccccc;
+    margin:4px 0;
+  }
+
+  @media (max-width:700px){
+    .column{ width: 100%; }
+  }
+
+  .hint{ font-size:12px; color:#a9a9a9; text-align:center; margin-top:10px; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>U-22 MCBATTLE 2025 FINAL</h1>
+    <div class="sub"></div>
+  </header>
+
+  <div class="wrap">
+    <div class="board">
+      <!-- Block 1 -->
+      <div class="column">
+        <div class="round-title">ブロックA - 1回戦</div>
+        <div class="match"><a class="player" href="https://youtu.be/jLBvMQCrHP8?si=VvtRFDyhBpyGabNN">REDWING</a><div class="vs">vs</div><a class="player" href="https://youtu.be/k491pzWtvZY?si=SzZxNe6fbRudXhaA">Bendy</a></div>
+        <div class="match"><a class="player" href="https://youtu.be/5VKXKFGxxG4?si=HMq9ucmIB8HiGuNl">彼岸</a><div class="vs">vs</div><a class="player" href="https://youtu.be/FcAP1o4t7wM?si=FlAq5FxYXIm15CiR">SURGE</a></div>
+        <div class="match"><a class="player" href="https://youtu.be/z16RxfOgwks?si=gpqxSwnPmSoXTLXe">Hawk-I</a><div class="vs">vs</div><a class="player" href="https://youtu.be/mObIgVy1ZQc?si=BN_fQPCHs-L5ROL1">ARKT</a></div>
+        <div class="match"><a class="player" href="https://youtu.be/4pujVx_aWqg?si=5hh3a7t2FqZ3TTnn">盧舎那</a><div class="vs">vs</div><a class="player" href="https://youtu.be/wkk5TOZ7pBQ?si=Rh3sKwGpEjyaePyq">虎伯</a></div>
+      </div>
+
+      <!-- Block 2 -->
+      <div class="column">
+        <div class="round-title">ブロックB - 1回戦</div>
+        <div class="match"><a class="player" href="https://youtu.be/_JLiZVJRnJ0?si=-G5R0bHP0V26p1fH">AAayX8</a><div class="vs">vs</div><a class="player" href="https://x.com/DNUTSMIC">D-Nut't</a></div>
+        <div class="match"><a class="player" href="https://youtu.be/SxW8TKEfoWE?si=xkcFqui_tCmpdkCg">HolyZen</a><div class="vs">vs</div><a class="player" href="https://soundcloud.com/lqfdd/next-to-you?si=5c0fd7f258784ead9a91b526a3c1e786&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing">1CP-AL-LAD</a></div>
+        <div class="match"><a class="player" href="https://youtu.be/87TkxTv2avk?si=D1UceFvOnefAsn0O">RunLine</a><div class="vs">vs</div><a class="player" href="https://www.youtube.com/@TGK_no_TAMI">天涯孤独の民</a></div>
+        <div class="match"><a class="player" href="https://youtu.be/kXhQmp_bNXM?si=LffsNwfkj2JoeTpH">FCザイロス</a><div class="vs">vs</div><a class="player" href="https://soundcloud.com/ai-candy-candy/youre-a-loser?si=bde88589cc6c443e86f22a662704cffe&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing">あちち</a></div>
+      </div>
+
+      <!-- Block 3 -->
+      <div class="column">
+        <div class="round-title">ブロックC - 1回戦</div>
+        <div class="match"><a class="player" href="https://soundcloud.com/kei-0312-baseball/ego-home-mic-relay-keita?si=1f8c533b17b94e838622f912c61ef167&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing">Keita</a><div class="vs">vs</div><a class="player" href="https://youtu.be/1lrX39WvjEs?si=odC8ywq1iW1m-5aX">ヨハネス</a></div>
+        <div class="match"><a class="player" href="https://youtu.be/B8XS5ZS5A4c?si=_tA2Cz_MGPmxQjx2">楓</a><div class="vs">vs</div><a class="player" href="https://youtu.be/PLhHoaXj-vo?si=Lotg7i78ydZNdznz">赤達磨</a></div>
+        <div class="match"><a class="player" href="https://youtu.be/JZrGBS4Kfks?si=4lT4xuyFNbYtZHrS">神</a><div class="vs">vs</div><a class="player" href="https://youtu.be/3zxQLiDiFB8?si=gcFjOHuHAlttP6Cm">lonelow</a></div>
+        <div class="match"><a class="player" href="https://youtu.be/b2t0iFflb7M?si=vdPT-wzCbGWtaxu0">J-ReZARD</a><div class="vs">vs</div><a class="player" href="https://youtu.be/H7bozg9mVbo?si=NlwqQUE9bP9dZx0Z">Sirogaras</a></div>
+      </div>
+
+      <!-- Block 4 -->
+      <div class="column">
+        <div class="round-title">ブロックD - 1回戦</div>
+        <div class="match"><a class="player" href="https://youtu.be/PJz1hODTqDw?si=g-CueboGF3sU9ur4">yayui</a><div class="vs">vs</div><a class="player" href="https://youtu.be/7tpbFIVsI84?si=E-hJQdZ1a5qYb03E">SZK</a></div>
+        <div class="match"><a class="player" href="https://soundcloud.com/user-635147275/21freestyle?si=399d8831f18f4de28a0cbce28d3c78ac&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing">ZVTTER</a><div class="vs">vs</div><a class="player" href="https://x.com/nakazi_08">NAKAZI</a></div>
+        <div class="match"><a class="player" href="https://youtube.com/@tetorisu_rhyme?si=UUO4B-Jc9R1hG9At">テトリス</a><div class="vs">vs</div><a class="player" href="https://soundcloud.com/nvjlmf9hhwhv/fire-seed-1?si=8ce4ed7e0bfb44b289f818b00a21f6e7&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing">火種</a></div>
+        <div class="match"><a class="player" href="https://www.youtube.com/@%E4%BD%90%E8%97%A4%E3%82%A2%E3%83%B4%E3%82%A1%E3%83%B3%E3%82%AE%E3%83%A3%E3%83%AB%E3%83%89">ヨーダイ</a><div class="vs">vs</div><a class="player" href="https://youtu.be/_GFv-MQ0Cwc?si=IiwVVluJPMVtQ5a6">L.B.R.L</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hint"></code> </div>
+
+<script>
+(function(){
+  document.addEventListener('click', function(e){
+    const a = e.target.closest('a.player');
+    if(!a) return;
+    if(a.getAttribute('href') === '#'){
+      e.preventDefault();
+      const url = prompt('このプレイヤーのリンクを入力してください（空欄でキャンセル）', '');
+      if(url && url.trim() !== ''){
+        a.setAttribute('href', url.trim());
+        window.open(url.trim(), '_blank');
+      }
+    }
+  }, false);
+})();
+</script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
